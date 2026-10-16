@@ -18,7 +18,7 @@ permalink: /projects/
             <p class="project-blurb">As a SURF Fellow at the CMSC, I am collaborating with Professor Dianyun Zhang in the Automated Fiber Placement (AFP) Lab to build a real-time digital twin. The team has been using a variety of sensors such as thermocouples, thermal imaging, and a 2D laser scanner to create this digital twin. My research is focused on developing a program to use the data from the 2D laser scanner to do real-time manufacturing defect detection. I'll be presenting on the work that I've done at the SURF Summer Symposium on July 30th, 2026!</p>
         </div>
         <div class="project-image-wrapper">
-            <img src="../assets/projects/fanuc_afp.jpg" alt="Fanuc AFP System" class="project-img">
+            <img src="../assets/projects/3d_profile_withdefects.png" alt="Fanuc AFP System" class="project-img">
         </div>
     </div>
     <!-- Project 2 (Image Left, Text Right) -->
