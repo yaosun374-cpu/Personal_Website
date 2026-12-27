@@ -3,25 +3,24 @@ layout: default
 ---
 <div class="home-grid">
     <div class="about-column">
-        <h1>I'm Rohan<span class="emph">.</span></h1>
-        <p class="tagline">aviation enthusiast · aerospace engineer · composite manufacturing</p>
-        <p>Hello! Thanks for stopping by. I'm a junior at Purdue University studying Aerospace Engineering. Currently, I am working at the Composite Manufacturing and Simulation Center as an Underraduate Researcher under Professor Dianyun Zhang. In my time at the CMSC, I've become very familiar with composite manufacturing. However, I'm most interested in the intersection between aerodynamics and structures. For that reason, I'm looking to explore how aerodynamic effects interact with new lightweight high-strength composites. </p>
-        <p>I love birds and planes, and spend hours trying to take pictures of them! Feel free to <a href="/photography">check those out.</a> Feedback—if you have any—is greatly appreciated, as I'm always trying to improve! My other hobbies include reading, hiking, badminton, and playing video games. Finally, here are some of my <a href="/favorites">favorites</a> if you'd like to learn more about me!</p>
+        <h1>I'm Yao<span class="emph">.</span></h1>
+        <p class="tagline">aerospace engineer · composite manufacturing · process simulation</p>
+        <p>Hello! Thanks for stopping by. I'm a Ph.D. student in the School of Aeronautics and Astronautics at Purdue University, working with Professor Dianyun Zhang. My research is on composite manufacturing: simulating how parts heat and cure in an autoclave, and building a digital twin for Automated Fiber Placement (AFP).</p>
+        <p>I also manage the AFP Lab at the Indiana Manufacturing Institute and teach the Mechanics of Materials lab. I earned my B.S. and M.S. in Aerospace Engineering from Purdue, and an M.S. in Motorsport Engineering from IUPUI.</p>
+        <p>Take a look at my <a href="/projects">projects</a>, or visit the <a href="/shop">shop</a> for my 3D prints.</p>
         <div class="contact-section">
             <p>See more of me below.</p>
             {% include 'social.html' markdown=0 | safe %}
         </div>
     </div>
     <div class="cards-column">
-        <!-- The headshot sits cleanly at the top of the right column -->
-        <img src="../assets/headshot.jpg" alt="Rohan Kelkar" class="home-headshot">
         <div class="base-card">
-            <span class="card-badge"><i class="fa-solid fa-bolt-lightning"></i> CURRENTLY</span>
-            <p>Researching at the CMSC, focusing on experimentally confirming an FEA model for three-point bending of a composite panel with AFP defects.</p>
+            <span class="card-badge"><i class="fa-solid fa-bolt-lightning"></i> RESEARCH</span>
+            <p>Autoclave process modeling, conjugate heat transfer, cure kinetics, and AFP digital twins.</p>
         </div>
         <div class="base-card">
-            <span class="card-badge"><i class="fa-solid fa-plane"></i> RECENTLY</span>
-            <p>Vehicle Lead for Purdue High Speed Plane. Doing trade studies to select a design for a Mach-speed aircraft that we are building from scratch.</p>
+            <span class="card-badge"><i class="fa-solid fa-cube"></i> SHOP</span>
+            <p>3D print files and printed parts that I design myself.</p>
         </div>
     </div>
 </div>

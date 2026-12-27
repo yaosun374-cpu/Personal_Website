@@ -1,5 +1,5 @@
 {
-	"name": "rohan-website",
+	"name": "yao-website",
 	"version": "1.0.0",
 	"type": "module",
 	"description": "This is my personal website. It's built using 11ty with the help of eleventy garden.",
@@ -10,12 +10,12 @@
 	},
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/rokelkar/aqrokelkarcheng.github.io.git"
+		"url": "git+https://github.com/yaosun374-cpu/Personal_Website.git"
 	},
 	"keywords": [],
-	"author": "Rohan Kelkar",
+	"author": "Yao Sun",
 	"license": "ISC",
-	"homepage": "https://github.com/rokelkar/rokelkar.github.io#readme",
+	"homepage": "https://github.com/yaosun374-cpu/Personal_Website#readme",
 	"devDependencies": {
 		"@11ty/eleventy": "^3.1.5",
 		"dprint": "^0.54.0",
